@@ -1,6 +1,6 @@
 {
  "sourceUrl": "https://koreaward-6.github.io/",
- "sourceDate": "2026년 11월 30일 (월)",
+ "sourceDate": "2026년 12월 01일 (화)",
  "restaurants": [
   {
    "id": "7d927ea8",
@@ -8,8 +8,8 @@
    "channel": "https://pf.kakao.com/_xgxlXKG",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdQSp,2AIqjX,%EC%9D%B4%EC%95%A4%EC%94%A8%EB%93%9C%EB%A6%BC%ED%83%80%EC%9B%8C7%EC%B0%A8,18976980,PLACE_POI/-/walk?c=17.00,0,0,0,dh",
    "address": "서울 금천구 디지털로9길 46 이앤씨드림타워7차 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/bf3ZH9/dJMcahfSYfV/tYHgPbKGjpwzfJcbKRVkL0/img_m.jpg",
-   "sha": "9ab8b0bf64c64fd9d804e472902e87620539622a34f04f7dcce39f6bb65a34af",
+   "imgUrl": "https://k.kakaocdn.net/dn/bogmLZ/dJMcaaOAiI4/C46JYAgCZIkcB1Iv6SFc71/img_m.jpg",
+   "sha": "c4373c1ee6458c77c0dcb8377ad6be27d7145645a520e6dab1594ddcff17015e",
    "img": "7d927ea8.jpg"
   },
   {
@@ -18,8 +18,8 @@
    "channel": "https://pf.kakao.com/_MnwHxj",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdrCz,2AIDEi,%EC%84%9C%EC%9A%B8%20%EA%B8%88%EC%B2%9C%EA%B5%AC%20%EA%B0%80%EB%A7%88%EC%82%B0%EB%A1%9C%2096,09545101,ADDRESS_POI/-/walk?c=15.00,0,0,0,dh",
    "address": "서울 금천구 가마산로 96 대륭테크노타운8차 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/f7PSV/dJMb99WgSOp/HwWFbKMy8ABKrScNKdWxb1/img_m.jpg",
-   "sha": "34c644bb2b7413ea453bbf1f6d96f9fdcbbba48849e15a605fb926b7703b9d8c",
+   "imgUrl": "https://k.kakaocdn.net/dn/c0wtzO/dJMcah02B1k/XozGa2ba5neOcBXm9HyKV1/img_m.jpg",
+   "sha": "59b6654cabe6cd53ee8af092e825ed6f5ff415932439012048369adf0a249e1d",
    "img": "dade9593.jpg"
   },
   {
@@ -28,8 +28,8 @@
    "channel": "https://pf.kakao.com/_xhNExmn",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdtkV,2AIq3l,%EA%B0%80%EC%82%B0%EC%96%B4%EB%B0%98%EC%9B%8C%ED%81%AC,1823111605,PLACE_POI/-/walk?c=17.00,0,0,0,dh",
    "address": "서울 금천구 가산디지털2로 135 가산어반워크 2층",
-   "imgUrl": "https://k.kakaocdn.net/dn/i2aJl/dJMcabs2Awn/x4paUHouG8djIABIkvBJnK/img_m.jpg",
-   "sha": "55ff0c7157ee2c197976053a8550f4a264043bcba5823c1e294ecf18f5863369",
+   "imgUrl": "https://k.kakaocdn.net/dn/7Xe7s/dJMcabT7S81/nBHVRU6YFoIOFz0G3bqbHK/img_m.jpg",
+   "sha": "2d8a8f71b5cdf27759ba5720c1295a5c961681a4a0ebb0695f678cfcadce8081",
    "img": "5e54a17a.jpg"
   },
   {
@@ -38,8 +38,8 @@
    "channel": "https://pf.kakao.com/_GmGxiX",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdByS,2AIxEJ,%EC%84%9C%EC%9A%B8%20%EA%B8%88%EC%B2%9C%EA%B5%AC%20%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B81%EB%A1%9C%20196,09545101,ADDRESS_POI/-/walk?c=17.00,0,0,0,dh",
    "address": "서울 금천구 가산디지털1로 196 에이스테크노타워10차 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/b11NqK/dJMcabT65Bq/tPFZv0fucOzZx8lk09fzeK/img_m.jpg",
-   "sha": "4c9f50dd1d04eb365c2aeb5e5bc52441210e88cd02328d855550d92bcefd7ce0",
+   "imgUrl": "https://k.kakaocdn.net/dn/bv4vwz/dJMcagORtt5/voK9HzYUPDS9ecfhgpEN7K/img_m.jpg",
+   "sha": "978a75be16ab2a77bae34aca41706ac7daabbe72d1d7aa8913097a0d0229a0f4",
    "img": "d1a7688c.jpg"
   },
   {
@@ -48,8 +48,8 @@
    "channel": "https://pf.kakao.com/_iyscG",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdqxQ,2AIpVf,%EB%94%94%ED%8F%B4%EB%A6%AC%EC%8A%A4%EC%A7%80%EC%8B%9D%EC%82%B0%EC%97%85%EC%84%BC%ED%84%B0,18979316,PLACE_POI/-/walk?c=17.00,0,0,0,dh",
    "address": "서울 금천구 서부샛길 606 대성디폴리스 지식산업센터 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/bY4lvp/dJMcaf9TWmJ/qHqw4RSkXRalxHwnJfKDaK/img_m.jpg",
-   "sha": "60363079a3fb52c8e3a07230ff6a086671edb671ebcd01790bf1827414dbdc64",
+   "imgUrl": "https://k.kakaocdn.net/dn/bCg5Ib/dJMcailuD6f/CpE6yqKxmWl4WcagwQ72n0/img_m.jpg",
+   "sha": "7b25908441959f626c761ee4766c338e3557448ad270d9236e1f255a1a17eab4",
    "img": "a79716e1.jpg"
   },
   {
@@ -58,8 +58,8 @@
    "channel": "https://pf.kakao.com/_mHWxjX",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdFvA,2AI77a,%EC%97%90%EC%9D%B4%EC%8A%A4%ED%83%9C%EC%84%B8%EB%9D%BC%ED%83%80%EC%9B%8C,1373967011,PLACE_POI/-/walk?c=15.00,0,0,0,dh",
    "address": "서울 금천구 가산디지털2로 46 에이스태세라타워 2층",
-   "imgUrl": "https://k.kakaocdn.net/dn/r7KqZ/dJMcaagIidU/Hr8prxkjzFZaPfoOkAXVOk/img_m.jpg",
-   "sha": "45038dc6059434883716f2bc9227bfa8a514e3136c8b1e12df730b61a7e8eb88",
+   "imgUrl": "https://k.kakaocdn.net/dn/co76iQ/dJMcaaneczQ/WohryIR5kTN1nRdUfS1tF1/img_m.jpg",
+   "sha": "56ff53a34abb2294a1880e6719fdf41fb31e1b231f959a2f5a8a146ed1d205ca",
    "img": "de877557.jpg"
   },
   {
@@ -68,8 +68,8 @@
    "channel": "https://pf.kakao.com/_NHxgEn",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdFkC,2AIqhz,%EC%9A%B0%EB%A6%BC%EB%9D%BC%EC%9D%B4%EC%98%A8%EC%8A%A4%EB%B0%B8%EB%A6%ACB%EB%8F%99,18981946,PLACE_POI/-/walk?c=19.00,0,0,0,dh",
    "address": "서울 금천구 가산디지털1로 168 우림라이온스밸리 B동 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/bE54F9/dJMcad5pLqO/zRgH6aQ1tDo6EBB9tOVEQ1/img_m.jpg",
-   "sha": "76b03be30cef2b34889a814bcfcd2ee6155c71ebad975ebec8a9c545ecf6fbc1",
+   "imgUrl": "https://k.kakaocdn.net/dn/l6lZH/dJMcadqSTlj/UAnrBjgUVb4MkGFWw2m0c1/img_m.jpg",
+   "sha": "2bf4b3c637397b1cc2d2dcdde831e818314c7f5d185dc0037b490f6194b31a11",
    "img": "e023a81d.jpg"
   },
   {
@@ -78,8 +78,8 @@
    "channel": "https://pf.kakao.com/_Rxkrxfn",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdAKO,2AIqx9,%EC%84%9C%EC%9A%B8%20%EA%B8%88%EC%B2%9C%EA%B5%AC%20%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B81%EB%A1%9C%20165,09545101,ADDRESS_POI/-/walk?c=18.00,0,0,0,dh",
    "address": "서울 금천구 가산디지털1로 165 가산비즈니스센터 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/bWuWzf/dJMcaiePu1Q/mV5ZJLoQpdduwTpZk1CBw1/img_m.jpg",
-   "sha": "abe2149dd182ad8278d607914c7ee7b8807f39fd41e75a9504c5ffee82ed931f",
+   "imgUrl": "https://k.kakaocdn.net/dn/JF90w/dJMb9927UjS/KKQlJFX0rUViaFjDgKjUW0/img_m.jpg",
+   "sha": "e9c118dcdc0a76fa48f9ddbf4504bcc82729aacdd74c03fbcaff68c82f152770",
    "img": "5aeba71b.jpg"
   },
   {
@@ -88,8 +88,8 @@
    "channel": "https://pf.kakao.com/_xaAvxlG",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdNjq,2AIh9q,%EB%B2%BD%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%B0%B8%EB%A6%AC5%EC%B0%A8,18981320,PLACE_POI/-/walk?c=16.00,0,0,0,dh",
    "address": "서울 금천구 벚꽃로 244 벽산 디지털 밸리 5차 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/b9u6uS/dJMcadkebJE/ZHIv01jWd7BWUSmNKHKveK/img_m.jpg",
-   "sha": "5f3dcf529e9914c6b28da8fecb49aba81b32b717c94beb6df5eba42377be107c",
+   "imgUrl": "https://k.kakaocdn.net/dn/cMe7aN/dJMcahtrql9/EcJ0ID7qkxMS1k2dRVi6yk/img_m.jpg",
+   "sha": "882cbebfec0435a6bce829f1339492dc4be73d6175a75d5a8261598be01b777c",
    "img": "55165eba.jpg"
   },
   {
@@ -98,8 +98,8 @@
    "channel": "https://pf.kakao.com/_DWnxlxj",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdIof,2AIiGg,STXV%ED%83%80%EC%9B%8C,19575296,PLACE_POI/-/walk?c=16.00,0,0,0,dh",
    "address": "서울특별시 금천구 가산디지털1로 128 STX V-TOWER 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/bY2PHC/dJMcagVsTl6/JowZuk7cTHLDk03OkG7OJ1/img_m.jpg",
-   "sha": "ad89fda0c2f12a0cb48fe5e94bc6f0a84f3e839cedb53d4ad8cc30404aa30c32",
+   "imgUrl": "https://k.kakaocdn.net/dn/mXExu/dJMcah71wLk/M6TxdIMaFZaARWLvUpxU91/img_m.jpg",
+   "sha": "c4d545862f22f1f590aebb3b895e0e379fedbfe6ee11862b175575d8ce75aff9",
    "img": "stx_e4c8b703.jpg"
   },
   {
@@ -108,8 +108,8 @@
    "channel": "https://pf.kakao.com/_yTbHb",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdEij,2AIcc2,%EC%84%9C%EC%9A%B8%EC%8B%9C%20%EA%B8%88%EC%B2%9C%EA%B5%AC%20%EB%8C%80%EB%A5%AD%ED%85%8C%ED%81%AC%EB%85%B8%ED%83%80%EC%9A%B419%EC%B0%A8%20%EC%A0%84%EA%B8%B0%EC%B0%A8%EC%B6%A9%EC%A0%84%EC%86%8C,1671568566,PLACE_POI/-/walk?c=16.00,0,0,0,dh",
    "address": "서울 금천구 가산디지털2로 70 대륭테크노타운19차 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/uMTWd/dJMcaiTmhlz/YnIs9HwmQSjz7QKwc2vNW1/img_m.jpg",
-   "sha": "84087d2b465323a046537262849d5860b7487809d1646549a3dacecf79b99de3",
+   "imgUrl": "https://k.kakaocdn.net/dn/ciIsn7/dJMcajqWYgI/Ke8k4CVnSOipXmYB4PlCi0/img_m.jpg",
+   "sha": "1060fb6461e102a02cddfed52266db68c245fbad65d8d796dd4d0bb7eaed8b51",
    "img": "19_63ef1327.jpg"
   },
   {
@@ -118,8 +118,8 @@
    "channel": "https://pf.kakao.com/_icxfpxj",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdMDB,2AI8Tz,%EC%84%9C%EC%9A%B8%20%EA%B8%88%EC%B2%9C%EA%B5%AC%20%EC%97%90%EC%9D%B4%EC%8A%A4%ED%95%98%EC%9D%B4%EC%97%94%EB%93%9C%ED%83%80%EC%9B%8C8%EC%B0%A8%20%EC%B0%A8%EC%A7%80%EB%B9%84%201%20%EC%A0%84%EA%B8%B0%EC%B0%A8%EC%B6%A9%EC%A0%84%EC%86%8C,1418802357,PLACE_POI/-/walk?c=15.00,0,0,0,dh",
    "address": "서울 금천구 가산디지털1로 84 에이스하이엔드타워8차 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/cehWYc/dJMcacepkoy/QIohjsTTudknyhF1k1B0Y1/img_m.jpg",
-   "sha": "b3c0b04445c0873f0817d82466eb9513b62f5a199323160d22f1f1340d8a51c6",
+   "imgUrl": "https://k.kakaocdn.net/dn/bB5aQK/dJMcaauedWk/kOTtLICy8HcIjZOuKskH1K/img_m.jpg",
+   "sha": "921239e101ca919847dfe4b89b3c6bdddf6c4154942e54653ad955d6f1b33a29",
    "img": "8_6d16e754.jpg"
   },
   {
@@ -128,8 +128,8 @@
    "channel": "https://pf.kakao.com/_bXxkxhb",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdDwV,2AIi3K,BYC%ED%95%98%EC%9D%B4%EC%8B%9C%ED%8B%B0,18979666,PLACE_POI/-/walk?c=16.91,0,0,0,dh",
    "address": "서울 금천구 가산디지털1로 131 BYC하이시티 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/bw1l9E/dJMcai6GBqM/GPelFgTTZ3Im7ef18cs0bK/img_m.jpg",
-   "sha": "05ae8dbce8c04605a22c118e42827e95364d8aea19facadb3387bfb25d006d75",
+   "imgUrl": "https://k.kakaocdn.net/dn/cuCFrK/dJMcadxsxvE/DfIhMgXz0YLFNir8VHVxBk/img_m.jpg",
+   "sha": "60dc67f83e82e614cf2a813ca162800f25416e7ff6262a308828123b38a32363",
    "img": "d9380783.jpg"
   },
   {
@@ -138,8 +138,8 @@
    "channel": "https://pf.kakao.com/_mYxfen",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdspP,2AIrCm,%EA%B0%80%EC%82%B0%EC%96%B4%EB%B0%98%EC%9B%8C%ED%81%AC2,1003114149,PLACE_POI/-/walk?c=17.00,0,0,0,dh",
    "address": "서울 금천구 가산디지털2로 143 가산어반워크2 2층",
-   "imgUrl": "https://k.kakaocdn.net/dn/c4bZiD/dJMb99268vn/EajA09tnlodNTzVRwKlc0K/img_m.jpg",
-   "sha": "18b927005b9227af3a51b34087873a6ad29620e290605cfa4bbdd749c845c132",
+   "imgUrl": "https://k.kakaocdn.net/dn/pBCbI/dJMcaa8Vnks/9cahPekJ4GR9kr3GrW66V1/img_m.jpg",
+   "sha": "e24d41c020d419af59717dd951e050b8900bf5268f7bff729dff026a9e7480ff",
    "img": "0113b1a3.jpg"
   },
   {
@@ -148,8 +148,8 @@
    "channel": "https://pf.kakao.com/_VRhxon",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdLTa,2AIqDf,%EC%84%9C%EC%9A%B8%20%EA%B8%88%EC%B2%9C%EA%B5%AC%20%EB%94%94%EC%A7%80%ED%84%B8%EB%A1%9C9%EA%B8%B8%2065,09545101,ADDRESS_POI/-/walk?c=17.00,0,0,0,dh",
    "address": "서울 금천구 디지털로9길 65 백상스타타워1차 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/tOEbU/dJMcafvrKKg/o8Ykk2WYGfGppiMIiPk8qk/img_m.jpg",
-   "sha": "798a5b8ad84d644247d64fd8c4cd9368ea1a6d0340d59de21232a674eea7538c",
+   "imgUrl": "https://k.kakaocdn.net/dn/cHlgbO/dJMcaaHP1zg/thysJukR3NEllpOa9yFK10/img_m.jpg",
+   "sha": "aa9aa53d344cdada9b737039a6d41324c3b2ac4de0d331955a85f90209fb3291",
    "img": "5105670c.jpg"
   },
   {
@@ -158,8 +158,8 @@
    "channel": "https://pf.kakao.com/_axkixdn",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdKQV,2AIuaL,%EC%8A%A4%ED%83%80%EB%B0%B8%EB%A6%AC,18976994,PLACE_POI/-/walk?c=17.00,0,0,0,dh",
    "address": "서울 금천구 디지털로9길 99 스타밸리 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/bx4Zjq/dJMcabmotZg/aK24KWHCDK66cL5Z62JP51/img_m.jpg",
-   "sha": "913d045052cf84a76179114e4f8adba8cdca8c9febd1ebc208c9bce8d7ec7f4f",
+   "imgUrl": "https://k.kakaocdn.net/dn/8ylLL/dJMcahGM305/iipx4xkzjqHFUZZIQ95Kwk/img_m.jpg",
+   "sha": "a08061576678f341c0bf3a5fe96a94b0ba04849f80056cf3eadadb87fb8f74ca",
    "img": "ed47092f.jpg"
   },
   {
@@ -168,8 +168,8 @@
    "channel": "https://pf.kakao.com/_gdqxdn",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdFHm,2AImfD,%EB%8C%80%EB%A5%AD%ED%85%8C%ED%81%AC%EB%85%B8%ED%83%80%EC%9A%B422%EC%B0%A8,1175928783,PLACE_POI/-/walk?c=17.00,0,0,0,dh",
    "address": "서울 금천구 가산디지털1로 146 대륭테크노타운 22차 1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/vBbum/dJMcah70zQk/LrRnKLRBYqmkKGix4sKfbK/img_m.jpg",
-   "sha": "f99d7c4030e8ef6f5b4fe28f2b0f26824a823db1717666496b2966696e557639",
+   "imgUrl": "https://k.kakaocdn.net/dn/5ehxi/dJMcaaHPYEl/0Ulw3BeL1kOLyHKDWhhWn1/img_m.jpg",
+   "sha": "da05a2fb06d55917f102dd401ffe2fa6c000f3cb401f946072b434b92a4621c3",
    "img": "edd59332.jpg"
   },
   {
@@ -178,8 +178,8 @@
    "channel": "https://pf.kakao.com/_vygYn",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdwpt,2AIssX,%ED%98%84%EB%8C%80%ED%85%8C%EB%9D%BC%ED%83%80%EC%9B%8C%20%EA%B0%80%EC%82%B0DK,1276717932,PLACE_POI/-/walk?c=17.00,0,0,0,dh",
    "address": "서울 금천구 가산디지털2로 144 현대테라타워 가산DK 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/bXRYps/dJMcadRRmCE/kWj3t65vEsoor3mFWCui81/img_m.jpg",
-   "sha": "6c0188da4cc1deeab9ddbd1a6f2dfc15957d8d38d560690d1e619700cd8f7bf2",
+   "imgUrl": "https://k.kakaocdn.net/dn/ACcJC/dJMcaf3dRKo/JECCmkoCP1tCAkxpHqhkp0/img_m.jpg",
+   "sha": "993c41c729ce9c70433ee7a2b2d1d95260f944343e1ad5c5adb11a90f0b1cfa7",
    "img": "81444959.jpg"
   },
   {
@@ -188,8 +188,8 @@
    "channel": "https://pf.kakao.com/_Hbden",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdXCP,2AIhug,%EC%84%9C%EC%9A%B8%20%EA%B8%88%EC%B2%9C%EA%B5%AC%20%EB%94%94%EC%A7%80%ED%84%B8%EB%A1%9C10%EA%B8%B8%2037,09545101,ADDRESS_POI/-/walk?c=16.00,0,0,0,dh",
    "address": "서울 금천구 디지털로10길 37 가산아스크타워 2층",
-   "imgUrl": "https://k.kakaocdn.net/dn/b5QtmC/dJMb99WgV1m/tDxWqv0ASNRvKgaE6Fr6M1/img_m.jpg",
-   "sha": "73bcc6dac610340f4ebaf50de4a1206e33bb0ccdf27e202dbb57271be49badab",
+   "imgUrl": "https://k.kakaocdn.net/dn/cpVGeI/dJMcaaVaWCq/FXKjH0ArqftKT7DZ1AtbWK/img_m.jpg",
+   "sha": "1c119882f592daea0cdd3e6f5b2784fd02d876e76dd9989c4511befe23b1f962",
    "img": "823ae485.jpg"
   },
   {
@@ -198,8 +198,8 @@
    "channel": "https://pf.kakao.com/_xnBzGn",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdOFI,2AIsCE,%EB%8C%80%EB%A5%AD%ED%8F%AC%EC%8A%A4%ED%8A%B8%ED%83%80%EC%9B%8C5%EC%B0%A8,18977159,PLACE_POI/-/walk?c=17.00,0,0,0,dh",
    "address": "서울 금천구 디지털로9길 68 대륭포스트타워5차 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/eCmTcl/dJMcaaudvMv/K8wnq1y3DtVPc0mNkm9a8K/img_m.jpg",
-   "sha": "6d7f0f48b082526fd6bd7192a808d9eb0547432e0a33eaead71409dbf82dc85d",
+   "imgUrl": "https://k.kakaocdn.net/dn/A5Ndn/dJMcagH4jvJ/TPt2Pni8n7N2K1eZRUrrH1/img_m.jpg",
+   "sha": "ab656ab1bdd3688676ad04f90a6bacf63f2d65c9ab528a3fa12136a98559799c",
    "img": "c7f1a82c.jpg"
   },
   {
@@ -208,8 +208,8 @@
    "channel": "https://pf.kakao.com/_XBiQxj",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdOFI,2AIsCE,%EB%8C%80%EB%A5%AD%ED%8F%AC%EC%8A%A4%ED%8A%B8%ED%83%80%EC%9B%8C5%EC%B0%A8,18977159,PLACE_POI/-/walk?c=17.00,0,0,0,dh",
    "address": "서울 금천구 디지털로9길 68 대륭포스트타워5차 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/CwmK8/dJMcagA8msU/PzBLZCtQB7knWMTCFmbV61/img_m.jpg",
-   "sha": "ff1ea4a5315f2b9ea696a6f4e4064b69b833e0c562c3fbcf5d5da4fdd1e2a210",
+   "imgUrl": "https://k.kakaocdn.net/dn/RqAXn/dJMcab7HwRY/3Zjn3qQ6Q1MFtR63uDdx9K/img_m.jpg",
+   "sha": "229755d1fe2b738dbd93845197be4f95bd40e9243a631251306f8e87d7b80e89",
    "img": "cb0176ed.jpg"
   },
   {
@@ -218,8 +218,8 @@
    "channel": "https://pf.kakao.com/_ECNfn",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdOF3,2AIcZ4,%ED%8D%BC%EB%B8%94%EB%A6%AD%EA%B0%80%EC%82%B0C%EB%8F%99,1713072974,PLACE_POI/-/walk?c=15.00,0,0,0,dh",
    "address": "서울 금천구 디지털로 178 퍼블릭가산 c동 3층",
-   "imgUrl": "https://k.kakaocdn.net/dn/DBwUj/dJMcacepkUt/01GkFZv7s8qsuWQREaWm5K/img_m.jpg",
-   "sha": "50e611e02fe31bd763a68971144f1b55c0cb425e3540022f5b021a054fd5a692",
+   "imgUrl": "https://k.kakaocdn.net/dn/dgMCop/dJMcacZPvQO/vQog89YfmH8ZnMVBb0xklk/img_m.jpg",
+   "sha": "0dba635d5dde0c5f7fdce6051ae9bf7e98e25abe2a42a892c7b762ab17c538d5",
    "img": "a117b56a.jpg"
   },
   {
@@ -228,8 +228,8 @@
    "channel": "https://pf.kakao.com/_WvkmX",
    "directions": "https://map.naver.com/p/directions/3zdEZf,2AIqV7,%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%8B%A8%EC%A7%80%EC%97%AD%207%ED%98%B8%EC%84%A0,746,SUBWAY_STATION/3zdRHE,2AHWQ1,%EC%84%9C%EC%9A%B8%20%EA%B8%88%EC%B2%9C%EA%B5%AC%20%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B81%EB%A1%9C%2030,09545101,ADDRESS_POI/-/walk?c=15.00,0,0,0,dh",
    "address": "서울 금천구 가산디지털1로 30 에이스하이엔드타워10차 지하1층",
-   "imgUrl": "https://k.kakaocdn.net/dn/bgIPru/dJMcaddb26w/DVhsFZePEHEaayMqiCZvIK/img_m.jpg",
-   "sha": "c5a3f7f44a90bf12def7085a8825145640b6d28bb3b71aa28776c3767ac07878",
+   "imgUrl": "https://k.kakaocdn.net/dn/Yrkx9/dJMcaaA0xfu/Lzy7QWJwWsjUo9t6eYfofK/img_m.jpg",
+   "sha": "b597ce6467276324f34da337ca1d3c2c938597d715ba99f42edb28f597ac36e2",
    "img": "7a72f664.jpg"
   }
  ]
