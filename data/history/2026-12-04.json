@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-04",
+ "restaurants": [
+  {
+   "id": "5aeba71b",
+   "ko": "라온푸드",
+   "price": null,
+   "dateShown": null,
+   "items": [
+    {
+     "ko": "행복한 한끼",
+     "en": "Happy meal",
+     "main": false
+    },
+    {
+     "ko": "건강한 한끼",
+     "en": "Healthy meal",
+     "main": false
+    },
+    {
+     "ko": "영양가 있는 음식",
+     "en": "Nutritious food",
+     "main": false
+    }
+   ],
+   "stats": {
+    "count": 3,
+    "mains": 0,
+    "proteins": [],
+    "proteinCount": 0,
+    "freeExtra": false,
+    "wonPerItem": null
+   }
+  }
+ ]
+}
